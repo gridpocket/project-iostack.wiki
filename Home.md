@@ -1,6 +1,6 @@
 This is the main page from **GridPocket** IO-Stack Project Wiki !
 
-[Go to Meter_Gen Home page](meter_gen/Meter_Gen-Home.md)
+Go to [Meter_Gen](Meter_Gen.md) Home page
 
 
 ***
