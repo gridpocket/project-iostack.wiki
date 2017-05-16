@@ -11,7 +11,7 @@
 | **city** | Paris | where the meter is |
 | **region** | 75 | region number of the city where the meter is (french regions have numbers from `01` to `95` and some exceptions (`2A`, `2B` and `971` to `976`) to identify them) |
 | **lat** | 48.848158 | latitude of the meter |
-| **long** | 2.327835 | longitude of the meter |
+| **lng** | 2.327835 | longitude of the meter |
 
 
 ***
