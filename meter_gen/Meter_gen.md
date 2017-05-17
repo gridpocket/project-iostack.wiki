@@ -4,7 +4,7 @@ This is the main page from **GridPocket**'s **Meter_Gen** Wiki for **IO-Stack** 
 
  - [-metersNumber -startID and -lastID](Meter_gen-Option-Metersnumber_startid_lastid)
  - [-beginDate -endDate and -interval](Meter_gen-Option-date_interval)
- - [-meterTypes](Meter_gen-Option-Metertypes)
+ - [-metersType](Meter_gen-Option-Meterstype)
  - [-out](Meter_gen-Option-Out)
  - [-temp](Meter_gen-Option-Temp)
  - [-location](Meter_gen-Option-Location)
