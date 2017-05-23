@@ -24,7 +24,8 @@ This is the main page from **GridPocket**'s **Meter_Gen** Wiki for **IO-Stack** 
 | * | [-out \[path\]](Meter_gen-Option-Out) | Specify where to generate file(s) |
 | * | -help <br/> -h | print help message instead of generating data |
 
-_*Opt: optional parameter: Non optional parameters should be specified in command line or in config file for the meter_gen to work_
+_*Opt: optional parameter.  
+Non optional parameters should be specified in command line or in config file for the meter_gen to work_
 
 # Generated Files
 
