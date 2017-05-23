@@ -41,5 +41,5 @@ Non optional parameters should be specified in command line or in config file fo
 # Version changelog
 
 - [Current](Meter_gen-Changelog)
-- [v4](Meter_gen-Changelog#Major-Version-4)
-- [v3](Meter_gen-Changelog#Major-Version-3)
+- [v4](Meter_gen-Changelog#major-version-4)
+- [v3](Meter_gen-Changelog#major-version-3)
