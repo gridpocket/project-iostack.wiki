@@ -1,7 +1,8 @@
 The **climat.json** file is used by meter_gen to arrange consumption depending on the climat zone and seasons.
 
 The file is formatted like following:
-```
+
+```json
 {
   "climats":{
     "$climatName1":{
@@ -14,7 +15,7 @@ The file is formatted like following:
 
   "climatZone":{
     "$countryID1":{
-      "$climatName1":[ $region1, $region2, ... ],
+      "$climatName1":[ "$region1", "$region2", ... ],
       "$climatName2":[ ... ],
       ...
     },
@@ -39,10 +40,3 @@ There should have no `$region` values present multiple times in a same `$country
 
 `coldS` and `hotS` have 2 fields `RatioAvg` and `RatioStddev`.  
 When generating consumption data, the consumption average will be multiplied by the value of `RatioAvg`, and the consumption standard deviation will be multiplied by `RatioStddev` value, before choosing consumption value using normal curve random with computed average and standard deviation.
-
-***
-
-Created at:         2017-05-10  
-Contributors :      Nathaël Noguès  
-Last Modified time: 2017-05-10  
-Last Modified by:   Nathaël Noguès
