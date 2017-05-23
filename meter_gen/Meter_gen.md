@@ -27,13 +27,19 @@ This is the main page from **GridPocket**'s **Meter_Gen** Wiki for **IO-Stack** 
 _*Opt: optional parameter.  
 Non optional parameters should be specified in command line or in config file for the meter_gen to work (except if -help option enabled, always working)_
 
-# Generated Files
-
-- [Generated data explanation](Meter_gen-Results)
-
 # Config Files
 
 - [Climats](Meter_gen-Config-Climats)
 - [Consumptions](Meter_gen-Config-consumptions)
 - [Locations](Meter_gen-Config-Locations)
 - [Meteo](Meter_gen-Config-Meteo)
+
+# Generated Files
+
+- [Generated data explanation](Meter_gen-Results)
+
+# Version changelog
+
+- [Current](Meter_gen-Changelog)
+- [v4](Meter_gen-Changelog#Major-Version-4)
+- [v3](Meter_gen-Changelog#Major-Version-3)
