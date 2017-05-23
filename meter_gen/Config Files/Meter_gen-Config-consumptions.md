@@ -38,14 +38,14 @@ Consumption is calculated by differents parameters:
 ```
 
 | Key | Parent bloc | Description |
-| --- | ------ | -------- | ----------- |
+|:--- |:------ |:----------- |
 | elec | *root* | Data from houses with electrical heater |
 | gas | *root* | Data from houses without electrical heater |
-| s20  | `elec`, `gas` Data from houses of 20m² surface |
-| s50  | `elec`, `gas` Data from houses of 50m² surface |
-| s70  | `elec`, `gas` Data from houses of 70m² surface |
-| s100 | `elec`, `gas` Data from houses of 100m² surface |
-| coldS | `s20`, `s50`, `s70`, `s100` Data from cold season (November to April) |
+| s20  | `elec`, `gas` | Data from houses of 20m² surface |
+| s50  | `elec`, `gas` | Data from houses of 50m² surface |
+| s70  | `elec`, `gas` | Data from houses of 70m² surface |
+| s100 | `elec`, `gas` | Data from houses of 100m² surface |
+| coldS | `s20`, `s50`, `s70`, `s100` | Data from cold season (November to April) |
 | hotS | `s20`, `s50`, `s70`, `s100` | Data from hot season (Mat to October) |
 | wDay | `coldS`, `hotS` | Data from working days (Monday to Friday) |
 | wEnd | `coldS`, `hotS` | Data from weenend days (Saturday & Sunday) |
