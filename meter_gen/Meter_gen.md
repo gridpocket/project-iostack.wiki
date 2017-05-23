@@ -2,7 +2,7 @@ This is the main page from **GridPocket**'s **Meter_Gen** Wiki for **IO-Stack** 
 
 # Meter_gen Options
 
-| Optional | Option | Description |
+| Opt | Parameter | Description |
 |:-:|:------ |:----------- |
 | | [-metersNumber \[integer\]](Meter_gen-Option-Metersnumber_startid_lastid) | with 'integer' is 1 or more, represent the total number of meter all meter_gen processes will generate |
 | | [-beginDate \[yyyy/mm/dd as string\]](Meter_gen-Option-date_interval) | The first date data will be generated at (basically at 00h00:00 of this date) |
@@ -24,6 +24,7 @@ This is the main page from **GridPocket**'s **Meter_Gen** Wiki for **IO-Stack** 
 | * | [-out \[path\]](Meter_gen-Option-Out) | Specify where to generate file(s) |
 | * | -help <br/> -h | print help message instead of generating data |
 
+_*Opt: optional parameter: Non optional parameters should be specified in command line or in config file for the meter_gen to work_
 
 # Generated Files
 
