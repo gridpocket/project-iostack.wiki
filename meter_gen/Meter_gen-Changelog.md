@@ -1,6 +1,15 @@
 # Major Version 4
 (Change of command line parsing and use of config files)
 
+## Minor Version 4.1
+
+### Update 4.1.0
+*2017, June the 5th*
+- Generated file name changed as `DD-MM-YYYY-NN-ext`, with `DD-MM-YYYY` is recording date, `NN` is file number and `ext` the file extension (like `.csv`)
+- Added `fileNameExt` option to specify generated file names and extention
+- Changed `out` option to specify only the path to generated file
+- `separateDataBy` and `maxFileSize` options now can be used together
+
 ## Minor Version 4.0
 
 ### Update 4.0.2
@@ -15,7 +24,7 @@
 - Help message extracted out of javascript file
 - Fixed consumption interpolation for months (was inverted)
 
-### Release 4.0.0
+### Update 4.0.0
 *2017, May the 5th*
 - Command line format changed: Any parameter is like optional (`-metersNumber`, `-beginDate`, `-endDate`, `-interval`)
 - Added `debug` printing option for showing progress and memory usage, by default, printing nothing
@@ -32,7 +41,7 @@
 *2017, May the 2nd*
 - Added progress printing for monitoring progress, generated file size, and memory usage
 
-### Release 3.3.0
+### Update 3.3.0
 *2017, April the 28th*
 - Added `maxFileSize` option
 - Added `startID` and `lastID` options
@@ -42,14 +51,13 @@
 *2017, April the 26th*
 - Fixed `separateFile` option
 
-## Release Version 3
+## Major Version 3
 *2017, April the 26th*
 - Hard Refactor of meter_gen
 - Increasing meter_gen speed
 - Fixed multiple errors of meter_gen
 - Extracted configurations to config files
 - Rewrite of method to choose meters locations
-
 
 # Older versions not recorded
 *No more information*
