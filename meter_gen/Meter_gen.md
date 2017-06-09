@@ -12,14 +12,12 @@ This is the main page from **GridPocket**'s **Meter_Gen** Wiki for **IO-Stack** 
 |   | [-endDate \[yyyy/mm/dd as string\]](Meter_gen-Option-Date_interval) | Last date data will be generated at (the last will be at 00h00:00 of this date) |
 |   | [-interval \[integer\]](Meter_gen-Option-Date_interval) | Specify the number of minutes between 2 data of the same meter. |
 | * | [-maxFileSize \[size\]](Meter_gen-Option-Maxfilesize) | Generate multiple files such as no generated files is bigger than the maxFileSize |
-| * | [-separateDataBy \[integer\]](Meter_gen-Option-Separatedataby) | Generate multiple files as in each file, there is data for all users timed at [integer] different dates |
 | * | [-metersType \["electric"/"elec", "gas", "mix"/"mixed"\]](Meter_gen-Option-Meterstype) | Specify the meter type for all meters that will be generated. |
 | * | [-temp (\[boolean\])](Meter_gen-Option-Temp) | add external temperature of meter for each data (°C) |
 | * | -meteoFile \[.json file\] | Specity the path to the file containing meteo information for -temp option |
 | * | [-location (\[boolean\])](Meter_gen-Option-Location) | add location information for each data (city name, longitude and latitude of where the meter is)
 | * | [-debug (\[boolean\])](Meter_gen-Option-Debug) | print information on console while generating (time spent, memory used, current progress) |
-| * | [-out \[path\]](Meter_gen-Option-Out) | Specify generated file(s) path(s) |
-| * | [-fileNameExt \[text\]](Meter_gen-Option-Out) | Specify generated file(s) name(s) end and extension |
+| * | [-out \[file path template\]](Meter_gen-Option-Out) | Specify generated file(s) path(s) |
 | * | [-config \[.json file\]](Meter_gen-Option-Config) | Specify a file that contains options (metersNumber, beginDate, endDate, interval, meterTypes and maybe others options) |
 |   | -consumptionsFile \[.json file\] | Specify the path to the file containing consumption average and standard deviations |
 |   | -climatFile \[.json file\] | Specity the path to the file containing climats information |

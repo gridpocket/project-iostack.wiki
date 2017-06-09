@@ -1,3 +1,5 @@
+** This option was removed for version v4.1.2 or Meter Gen. **
+
 Meter_gen option **-separateDataBy**:
 
 From the usage message:
