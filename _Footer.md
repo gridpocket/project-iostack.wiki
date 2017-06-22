@@ -1,6 +1,3 @@
-Wiki Contributors : Nathaël Noguès  
-Society: GridPocket SAS, for IOStack project
-
 # License
 Copyright 2017 GridPocket SAS
 
