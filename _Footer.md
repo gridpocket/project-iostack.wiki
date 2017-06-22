@@ -1,7 +1,19 @@
-# Licence
-The meter_gen application is **open source**, **free to modify and to be used** for all **non-commercial and commercial** purposes.
-
 Wiki Contributors : Nathaël Noguès  
 Society: GridPocket SAS, for IOStack project
+
+# License
+Copyright 2017 GridPocket SAS
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+> http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 
 Email contact@gridpocket.com for more information.
