@@ -10,11 +10,3 @@ From the usage message:
 	Without boolean value, equivalent to '-location true'
 	If no option location, equivalent to '-location false'
 ```
-
-
-***
-
-Created at:         2017-05-10  
-Contributors :      Nathaël Noguès  
-Last Modified time: 2017-05-10  
-Last Modified by:   Nathaël Noguès

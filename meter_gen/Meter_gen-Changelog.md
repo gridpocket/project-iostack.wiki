@@ -1,7 +1,33 @@
 # Major Version 4
 (Change of command line parsing and use of config files)
 
+## Minor Version 4.2
+
+### Update 4.2.0
+*2017, August the 17th*
+- Added GO version (before was only Javascript)
+- Renamed `startID` to `firstID` to improve consitency (`startID` is always existing but now deprecated)
+- Renamed `beginDate` to `firstDate` (`beginDate` is always existing but now deprecated)
+- Renamed `endDate` to `lastDate` (`endDate` is always existing but now deprecated)
+- Added `compile.sh` files to do compile/install tasks independamently to the implementation
+- Added `meter_gen.sh` files to execute different implementations of meter_gen the same way
+
 ## Minor Version 4.1
+
+### Update 4.1.3
+*2017, June the 19th*
+- Fix already existing folder problem (when using paralel computation)
+
+### Update 4.1.2
+*2017, June the 9th*
+- Generated file names now using templatable notation in `out` option.
+- Removed `separateDataBy`, data will automatically be separated depending on the file name (following `out` option template)
+- Debug print maximum 5 times per seconds, avoiding loosing time on printing when many fast treatments.
+- Fixed bug when folder where to generate data already exists.
+
+### Update 4.1.1
+*2017, June the 6th*
+- Removed `fileNameExt` option, now included in `out` option.
 
 ### Update 4.1.0
 *2017, June the 5th*
